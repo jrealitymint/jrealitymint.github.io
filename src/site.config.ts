@@ -6,7 +6,7 @@
 
 export const site = {
   // Shown in the header, footer, and browser tab
-  name: "Your Name",
+  name: "Jason",
 
   // The big line on the home page. One sentence about what you make.
   tagline: "An artist making things worth looking at.",
